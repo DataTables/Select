@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<dt-example table-type="html" table-class="table table-striped table-bordered" order="2" framework="bootstrap4">
+<dt-example table-type="html" table-class="table table-striped table-bordered" order="1" framework="bootstrap4">
 
 <css lib="datatables select"/>
 <js lib="datatables select">

@@ -1,0 +1,22 @@
+
+@use 'defaults.scss';
+@use 'common.scss';
+
+table.dataTable .check {
+	--bs-border-color: rgb(181, 181, 181);
+
+	&:checked {
+		// BS doesn't use the variable here for some reason
+		border-color: rgb(236, 236, 236);
+	}
+}
+
+:root[data-bs-theme="dark"] {
+	table.dataTable .check {
+		--bs-border-color: rgb(98, 98, 98);
+
+		&:checked {
+			border-color: rgb(236, 236, 236);
+		}
+	}
+}

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<dt-example table-type="html" order="3" framework="bootstrap5">
+<dt-example table-type="html" order="2" framework="bootstrap5">
 
 <css lib="datatables select"/>
 <js lib="datatables select">
@@ -16,7 +16,7 @@ new DataTable('#example', {
 
 <info><![CDATA[
 
-This example shows DataTables and the Select extension being used with [Bootstrap 5](http://getbootstrap.com) providing the styling. The DataTables / Bootstrap 5 integration provides seamless integration for DataTables to be used in a Bootstrap 5 page.
+This example shows DataTables and the Select extension being used with [Bootstrap 5](https://getbootstrap.com/docs/5.3/) providing the styling. The DataTables / Bootstrap 5 integration provides seamless integration for DataTables to be used in a Bootstrap 5 page.
 
 ]]></info>
 
