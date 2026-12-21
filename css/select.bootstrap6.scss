@@ -5,6 +5,9 @@
 table.dataTable .check {
 	--bs-border-color: rgb(181, 181, 181);
 
+	margin: 0;
+	vertical-align: middle;
+
 	&:checked {
 		// BS doesn't use the variable here for some reason
 		border-color: rgb(236, 236, 236);
